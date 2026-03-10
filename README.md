@@ -1,2 +1,38 @@
-# coffee-sales-analysis
-Data cleaning and exploratory analysis of coffee shop sales using Python and Power BI.
+# Coffee Sales Analysis
+
+This project analyzes sales data from a coffee shop using Python and Power BI.
+
+## Project workflow
+
+1. Data cleaning and preprocessing using Python (Pandas)
+2. Exploratory data analysis
+3. Interactive dashboard built in Power BI
+
+## Tools used
+
+- Python
+- Pandas
+- Power BI
+
+## Key insights
+
+- Salad and Sandwich generate the highest revenue.
+- Coffee is one of the most sold products in units but not in revenue.
+- In-store and Takeaway sales show similar revenue levels.
+
+## Dashboard
+
+![Dashboard](dashboard/coffee_sales_dashboard.png)
+
+## Repository structure
+
+coffee-sales-analysis
+│
+├── data
+│   └── coffee_sales_clean.csv
+│
+├── notebooks
+│   └── coffee_sales_analysis.ipynb
+│
+└── dashboard
+    └── coffee_sales_dashboard.png
