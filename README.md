@@ -17,8 +17,9 @@ This project analyzes sales data from a coffee shop using Python and Power BI.
 ## Key insights
 
 - Salad and Sandwich generate the highest revenue.
-- Coffee is one of the most sold products in units but not in revenue.
-- In-store and Takeaway sales show similar revenue levels.
+- Coffee is among the most sold products by quantity but not by revenue.
+- In-store and takeaway sales are relatively balanced.
+- Payment methods show no clear dominant preference.
 
 ## Dashboard
 
